@@ -9,11 +9,11 @@ body {
 
 svg {
   height: calc(100vh - 2rem);
-  margin: 1rem
+  margin: 1rem;
 }
 
 path {
-  stroke: #FCFCFC;
+  stroke: #fcfcfc;
 }
 
 #squigg {
